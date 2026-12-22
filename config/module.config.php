@@ -2,7 +2,7 @@
 
 namespace Selection;
 
-return  [
+return [
     'api_adapters' => [
         'invokables' => [
             'selections' => Api\Adapter\SelectionAdapter::class,

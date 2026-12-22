@@ -8,12 +8,12 @@ use Omeka\Site\ResourcePageBlockLayout\ResourcePageBlockLayoutInterface;
 
 class SelectionButton implements ResourcePageBlockLayoutInterface
 {
-    public function getLabel() : string
+    public function getLabel(): string
     {
         return 'Selection button'; // @translate
     }
 
-    public function getCompatibleResourceNames() : array
+    public function getCompatibleResourceNames(): array
     {
         return [
             'items',
@@ -22,7 +22,7 @@ class SelectionButton implements ResourcePageBlockLayoutInterface
         ];
     }
 
-    public function render(PhpRenderer $view, AbstractResourceEntityRepresentation $resource) : string
+    public function render(PhpRenderer $view, AbstractResourceEntityRepresentation $resource): string
     {
         $plugins = $view->getHelperPluginManager();
         $siteSetting = $plugins->get('siteSetting');

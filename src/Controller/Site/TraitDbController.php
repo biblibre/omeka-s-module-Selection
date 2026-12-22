@@ -587,10 +587,10 @@ trait TraitDbController
         }
         try {
             return $this->api()->read('selections', [
-                    'id' => $id,
-                    'owner' => $user->getId(),
-                    'isDynamic' => false,
-                ])->getContent();
+                'id' => $id,
+                'owner' => $user->getId(),
+                'isDynamic' => false,
+            ])->getContent();
         } catch (Exception $e) {
             return null;
         }
